@@ -1,0 +1,31 @@
+
+body {
+  margin: 0;
+  background-color:burlywood;
+  font-family:Georgia, serif;
+  color:black;
+}
+#header {
+  background-color:burlywood;
+  text-align: center;
+  padding: 70px 30px;
+}
+#footer {
+  background-color:burlywood;
+  text-align:center;
+  padding:40px 20px;
+  color:white;
+}
+#footer p {
+margin:6px 0;
+}
+.category {
+  padding:70px 30px
+}
+#Appetizers h2,
+#appetizers .price {
+  color:black
+}
+Entrees {
+  background-color:bisque
+}
