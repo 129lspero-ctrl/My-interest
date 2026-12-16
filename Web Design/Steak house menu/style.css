@@ -27,5 +27,9 @@ margin:6px 0;
   color:black
 }
 Entrees {
-  background-color:bisque
+  background-color:brown
+}
+#Entrees h2,
+#Entrees .price {
+  color:black
 }
